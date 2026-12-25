@@ -2,7 +2,7 @@
 
 # Hi, I'm bilered
 
-**Building rooted Android utilities & low-level system tools.**
+**Building Android utilities & low-level system tools.**
 
 </div>
 
